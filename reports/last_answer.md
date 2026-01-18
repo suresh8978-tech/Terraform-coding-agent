@@ -1,0 +1,1 @@
+Claude failed: AuthenticationError: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CXFfQttAAQ9vzkJvi36xv'}

@@ -1,0 +1,9 @@
+langgraph>=0.0.60
+langchain>=0.1.16
+langchain-core>=0.1.45
+
+langchain-anthropic>=0.1.11
+anthropic>=0.25.0
+
+python-dotenv>=1.0.0
+typing-extensions>=4.9.0
